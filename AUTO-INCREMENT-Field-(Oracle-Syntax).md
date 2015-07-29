@@ -15,3 +15,5 @@ To insert a new record into the `"Persons"` table, we will have to use the `next
     VALUES (seq_person.nextval,'Lars','Monsen')
 
 The SQL statement above would insert a new record into the `Persons` table. The `ID` column would be assigned the next number from the `seq_person` sequence. The `FirstName` column would be set to `Lars` and the `LastName` column would be set to `Monsen`.
+
+[http://www.w3schools.com/sql/sql_autoincrement.asp](http://www.w3schools.com/sql/sql_autoincrement.asp)
