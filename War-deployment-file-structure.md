@@ -1,0 +1,1 @@
+![war deployment file structure](http://i.stack.imgur.com/MJriS.png)
